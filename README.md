@@ -22,7 +22,7 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 ## Progress Log
 - [x] Step 1: Downloaded Server 2022 Eval ISO & configured `DC01-Corp` VM
 - [x] Step 2: OS installation, hostname, and static IP configuration
-- [ ] Step 3: AD DS role installation & domain promotion
+- [x] Step 3: AD DS role installation & domain promotion
 - [ ] Step 4: OU structure & security groups
 - [ ] Step 5: PowerShell CSV user import script
 - [ ] Step 6: Baseline GPOs & testing
