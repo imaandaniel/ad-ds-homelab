@@ -23,8 +23,8 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 - [x] Step 1: Downloaded Server 2022 Eval ISO & configured `DC01-Corp` VM
 - [x] Step 2: OS installation, hostname, and static IP configuration
 - [x] Step 3: AD DS role installation & domain promotion
-- [ ] Step 4: OU structure & security groups
-- [ ] Step 5: PowerShell CSV user import script
+- [x] Step 4: OU structure & security groups
+- [x] Step 5: PowerShell CSV user import script
 - [ ] Step 6: Baseline GPOs & testing
 - [ ] Step 7: Cloud IAM comparison (AD vs. AWS IAM)
 
@@ -40,3 +40,16 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 
 ### Organizational Units & Security Groups
 ![OU Structure and Security Groups](screenshots/04-ou-structure.png)
+
+### Automated Bulk User Provisioning (PowerShell + CSV)
+#### Engineering OU (7 users + `GRP-Engineering`)
+![Engineering OU](screenshots/05-Engineering-users-created.png)
+
+#### Finance OU (7 users + `GRP-Finance`)
+![Finance OU](screenshots/05-Finance-users-created.png)
+
+#### HR OU (7 users + `GRP-HR`)
+![HR OU](screenshots/05-HR-users-created.png)
+
+#### IT-Admins OU (7 users + `GRP-IT-Admins`)
+![IT-Admins OU](screenshots/05-IT Admins-users-created.png)
