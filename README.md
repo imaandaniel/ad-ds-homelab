@@ -37,3 +37,6 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 
 ### Domain Controller Promotion (`corp.internal`)
 ![Domain Controller Promotion](screenshots/03-ad-ds-promoted.png)
+
+### Organizational Units & Security Groups
+![OU Structure and Security Groups](screenshots/04-ou-structure.png)
