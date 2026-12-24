@@ -54,6 +54,8 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 #### IT-Admins OU (7 users + `GRP-IT-Admins`)
 ![IT-Admins OU](screenshots/05-ITAdmins-users-created.png)
 
+- Automation script and sample input schema: [`scripts/provision_users.ps1`](scripts/provision_users.ps1) and [`scripts/users.csv`](scripts/users.csv) *(passwords scrubbed; lab uses temporary mock accounts only)*
+
 ### Baseline Group Policy Objects (`GPO-Block-USB-Restricted`)
 ![GPO Security Policies](screenshots/06-gpo-security-policies.png)
 
