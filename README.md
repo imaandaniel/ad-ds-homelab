@@ -10,7 +10,7 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 - Compare on-prem AD constructs (OUs/GPOs/Security Groups) with AWS IAM concepts
 
 ## Lab Environment
-- **Host:** HP Victus 15 (AMD Ryzen 7 7735HS, 16 GB RAM, 512 GB SSD)
+- **Host:** HP Victus 16 (AMD Ryzen 7 7735HS, 16 GB RAM, 512 GB SSD)
 - **Hypervisor:** Oracle VirtualBox
 - **VM (`DC01-Corp`):**
   - OS: Windows Server 2022 Standard Evaluation (Desktop Experience)
