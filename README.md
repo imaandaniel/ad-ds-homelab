@@ -25,8 +25,8 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 - [x] Step 3: AD DS role installation & domain promotion
 - [x] Step 4: OU structure & security groups
 - [x] Step 5: PowerShell CSV user import script
-- [ ] Step 6: Baseline GPOs & testing
-- [ ] Step 7: Cloud IAM comparison (AD vs. AWS IAM)
+- [x] Step 6: Baseline GPOs & testing
+- [x] Step 7: Cloud IAM comparison (AD vs. AWS IAM)
 
 ## Screenshots
 ### Initial VM Configuration (`DC01-Corp`)
@@ -56,3 +56,16 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 
 ### Baseline Group Policy Objects (`GPO-Block-USB-Restricted`)
 ![GPO Security Policies](screenshots/06-gpo-security-policies.png)
+
+## On-Premises Active Directory vs. AWS IAM
+
+| Concept | On-Premises AD DS (`corp.internal`) | AWS IAM Equivalent |
+| :--- | :--- | :--- |
+| **Top-Level Boundary** | Forest / Domain (`corp.internal`) | AWS Organization / AWS Account |
+| **Organizational Hierarchy** | Organizational Units (`HR`, `Finance`, `Engineering`, `IT-Admins`) | AWS Organizations Organizational Units (OUs) |
+| **User Identity** | AD User (`arahman@corp.internal`) | IAM User / IAM Identity Center User |
+| **Access Grouping** | Security Groups (`GRP-Finance`, `GRP-HR`) | IAM Groups (or Identity Center Groups) |
+| **Policy & Guardrails** | Group Policy Objects (`Default Domain Policy`, `GPO-Block-USB-Restricted`) | Service Control Policies (SCPs) & IAM Policies |
+| **Password / Lockout Rules** | Account Lockout Policy (5 attempts / 15 min) | IAM Account Password Policy & MFA |
+| **Privileged Access** | `Domain Admins` / `IT-Admins` | IAM Roles (temporary credentials via STS) |
+| **Automation** | PowerShell (`Import-Csv`, `New-ADUser`) | AWS CLI, Terraform, or CloudFormation |
