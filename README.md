@@ -52,4 +52,4 @@ A hands-on Windows Server 2022 homelab built to practice on-premises identity an
 ![HR OU](screenshots/05-HR-users-created.png)
 
 #### IT-Admins OU (7 users + `GRP-IT-Admins`)
-![IT-Admins OU](screenshots/05-IT Admins-users-created.png)
+![IT-Admins OU](screenshots/05-ITAdmins-users-created.png)
